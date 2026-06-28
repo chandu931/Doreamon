@@ -1,0 +1,35 @@
+{
+  "register": [
+    {
+      "id": "5904",
+      "useremail": "shobit@gmail.com",
+      "userpass": "shobi123"
+    },
+    {
+      "id": "f447",
+      "useremail": "kiran@gmail.com",
+      "userpass": "k123"
+    },
+    {
+      "id": "8794",
+      "useremail": "priya@gmail.com",
+      "userpass": "p123"
+    },
+    {
+      "id": "5310",
+      "useremail": "mahesh@gmail.com",
+      "userpass": "m123"
+    },
+    {
+      "id": "ecab",
+      "useremail": "virat@gmail.com",
+      "userpass": "v123"
+    },
+    {
+      "id": "171f",
+      "useremail": "rakesh@gmail.com",
+      "userpass": "raki123"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

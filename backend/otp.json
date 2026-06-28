@@ -1,0 +1,60 @@
+{
+  "otp": [
+    {
+      "id": "b4e7",
+      "email": "",
+      "otp": "123456"
+    },
+    {
+      "id": "b735",
+      "email": "",
+      "otp": "123456"
+    },
+    {
+      "id": "cdb1",
+      "email": "",
+      "otp": "123456"
+    },
+    {
+      "id": "151d",
+      "email": "chandanabsullia123@gmail.com",
+      "otp": "123456"
+    },
+    {
+      "id": "dc12",
+      "email": "chandanabsullia123@gmail.com",
+      "otp": "123456"
+    },
+    {
+      "id": "5cf1",
+      "email": "chandanabsullia123@gmail.com",
+      "otp": "123456"
+    },
+    {
+      "id": "d507",
+      "email": "shobit@gmail.com",
+      "otp": "603452"
+    },
+    {
+      "id": "320c",
+      "email": "shobit@gmail.com",
+      "otp": "722254"
+    },
+    {
+      "id": "baa5",
+      "email": "shobit@gmail.com",
+      "otp": "288640"
+    },
+    {
+      "id": "0b89",
+      "email": "rakesh@gmail.com",
+      "otp": "621039"
+    },
+    {
+      "id": "b668",
+      "email": "shobit@gmail.com",
+      "otp": "754708"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

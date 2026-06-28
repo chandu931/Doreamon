@@ -1,0 +1,12 @@
+{
+  "user": [
+    {
+      "id": "928d",
+      "firstName": "chand",
+      "lastName": "Demo",
+      "age": "40",
+      "city": "chennai"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
